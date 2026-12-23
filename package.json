@@ -1,0 +1,31 @@
+{
+  "name": "dellivery-ndr-rescue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dellivery NDR Rescue — AI agent that saves failed COD deliveries on a WhatsApp-style chat and writes outcomes back to the TMS.",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3000}",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "eval": "tsx scripts/eval.ts",
+    "eval:live": "tsx scripts/eval-live.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "mock:tms": "tsx scripts/mock-tms-server.ts"
+  },
+  "dependencies": {
+    "@libsql/client": "0.18.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "5.1.2"
+  }
+}
