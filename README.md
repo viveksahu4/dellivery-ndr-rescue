@@ -2,7 +2,8 @@
 
 A multilingual, WhatsApp-style chat agent that saves failed COD deliveries (NDRs) for Dellivery's pilot brands. It reaches customers in **English, हिन्दी, Hinglish and தமிழ்**, follows the right flow for each failure reason, confirms before acting, writes the outcome back to the hosted TMS **idempotently**, and gives the NDR desk a live console with human takeover, safety guardrails and ₹ cost per rescued shipment.
 
-- **Live demo:** _to be added after deployment (see [Deploy](#deploy))_
+- **Source code:** https://github.com/viveksahu4/dellivery-ndr-rescue (public)
+- **Live demo:** _pending deployment — no hosting credentials were available during the build; follow [Deploy](#deploy) or run locally with `npm run dev` (see Quick start)_
 - **Architecture:** [ARCHITECTURE.md](ARCHITECTURE.md)
 - **Discovery (≤2 pages):** [docs/discovery.md](docs/discovery.md)
 
