@@ -2,6 +2,9 @@
 
 A multilingual, WhatsApp-style chat agent that saves failed COD deliveries (NDRs) for Dellivery's pilot brands. It reaches customers in **English, हिन्दी, Hinglish and தமிழ்**, follows the right flow for each failure reason, confirms before acting, writes the outcome back to the hosted TMS **idempotently**, and gives the NDR desk a live console with human takeover, safety guardrails and ₹ cost per rescued shipment.
 
+> **🚀 Live demo:** https://dellivery-ndr-rescue-dusky.vercel.app
+> **Customer chat:** https://dellivery-ndr-rescue-dusky.vercel.app/chat · **Ops console:** https://dellivery-ndr-rescue-dusky.vercel.app/ops (`ops` / `dellivery-demo`) · **Brand settings:** https://dellivery-ndr-rescue-dusky.vercel.app/ops/brand-configs
+
 - **Live demo:** https://dellivery-ndr-rescue-dusky.vercel.app
 - **Source code:** https://github.com/viveksahu4/dellivery-ndr-rescue (public)
 - **Architecture:** [ARCHITECTURE.md](ARCHITECTURE.md)
